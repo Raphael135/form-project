@@ -1,0 +1,37 @@
+h4 {
+  color: #ff8a8a;
+  font-size: 32px;
+  font-family: sans-serif;
+  border: 1px solid #000000;
+}
+
+/* Class and ID */
+.title1 {
+  color: #000000;
+  background-color: #fff;
+  border: 1px solid red;
+  font-size: 28px;
+}
+
+#title2 {
+  color: yellow;
+  background-color: #000;
+  border: 3px solid blue;
+}
+
+/* Name colors */
+.color-name {
+  color: #023874;
+}
+
+/* RGBA - o último valor é o quanto de opacidade tem */
+.rgba {
+  background-color: rgb(255, 138, 138, 0.3);
+  color: #000;
+}
+
+.bg-opacity {
+  background-color: #999;
+  color: #fff;
+  opacity: 0.5;
+}

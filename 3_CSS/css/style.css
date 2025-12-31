@@ -1,0 +1,82 @@
+body {
+  background-color: #e0fbff;
+  padding-bottom: 500px;
+  font-family: sans-serif;
+}
+
+h3 {
+  color: green;
+}
+
+.bg-image {
+  background-image: url("../img/riva.jpg");
+  padding: 10px;
+  color: #fff;
+}
+
+.bg-image2 {
+  background-image: url("../img/Roberto.jpg");
+  padding: 10px;
+  color: #000;
+}
+
+.box-model {
+  margin: 20px;
+  padding: 15px 25px;
+  border: 3px solid #845;
+  border-radius: 7px;
+  width: 200px;
+  height: 400px;
+}
+
+/* Display inline - tudo na mesma linha*/
+.display-inline {
+  background-color: #4eff4e;
+  display: inline-block;
+  margin: 10px;
+  width: 50px;
+  height: 80px;
+}
+
+/* z-index: Exemplo de uso */
+.container-2 {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  border: 2px solid #333;
+  margin: 50px auto;
+}
+
+.box {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  opacity: 0.9;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-family: sans-serif;
+}
+
+.box1 {
+  background-color: crimson;
+  top: 20px;
+  left: 20px;
+  z-index: 1;
+}
+
+.box2{
+  background-color: royalblue;
+  top: 50px;
+  left: 50px;
+  z-index: 3;
+}
+
+.box3 {
+  background-color: seagreen;
+  top: 80px;
+  left: 80px;
+  z-index: 2;
+}
